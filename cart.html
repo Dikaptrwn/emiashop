@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart | EmiaShop</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="images/logo.png" />
+  </head>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+  />
+  <body>
+    <!--=========================================
+                TOP BAR
+==========================================-->
+
+    <div class="top-bar">
+      <p>🇮🇩 Handmade in Bali Since 2000 • Wholesale & Retail</p>
+    </div>
+
+    <!--=========================================
+                HEADER
+==========================================-->
+
+    <header>
+      <div class="container navbar">
+        <!-- Logo -->
+
+        <a href="index.html" class="logo">
+          <img src="images/logo.png" alt="EmiaShop" />
+        </a>
+
+        <!-- Menu -->
+
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="shop.html" class="active">Shop</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Right Menu -->
+
+        <div class="nav-icons">
+          <a href="#">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </a>
+
+          <a href="cart.html" class="cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <span>0</span>
+          </a>
+
+          <a href="shop.html" class="shop-btn"> Shop Now </a>
+        </div>
+      </div>
+    </header>
+
+    <!--=========================================
+            SHOPPING CART
+==========================================-->
+
+    <section class="cart-page">
+      <div class="container">
+        <div class="section-title">
+          <span>Your Shopping Cart</span>
+
+          <h2>Cart Summary</h2>
+        </div>
+
+        <div class="cart-container">
+          <!-- Cart Table -->
+
+          <div class="cart-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Price</th>
+                  <th>Quantity</th>
+                  <th>Total</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="cart-product">
+                      <img src="images/tas2.png" alt="" />
+
+                      <div>
+                        <h4>Handwoven Beach Bag</h4>
+
+                        <small>Ready Stock</small>
+                      </div>
+                    </div>
+                  </td>
+
+                  <td>Rp 320.000</td>
+
+                  <td>
+                    <input type="number" value="1" min="1" />
+                  </td>
+
+                  <td>Rp 320.000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Order Summary -->
+
+          <div class="order-summary">
+            <h3>Order Summary</h3>
+
+            <div class="summary-item">
+              <span>Subtotal</span>
+
+              <span>Rp 320.000</span>
+            </div>
+
+            <div class="summary-item">
+              <span>Shipping</span>
+
+              <span>Rp 20.000</span>
+            </div>
+
+            <div class="summary-item total">
+              <span>Total</span>
+
+              <span>Rp 340.000</span>
+            </div>
+
+            <a href="checkout.html" class="btn-primary">
+              Proceed to Checkout
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--=========================================
+                FOOTER
+==========================================-->
+
+    <footer>
+      <div class="container footer-container">
+        <div>
+          <h2>EmiaShop</h2>
+
+          <p>Handmade Bags & Handicrafts from Bali since 2000.</p>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+
+          <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="shop.html">Shop</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Contact</h3>
+
+          <p>Seminyak, Bali</p>
+
+          <p>WhatsApp : 082xxxx</p>
+
+          <p>Instagram : @emia_shop</p>
+        </div>
+      </div>
+
+      <div class="copyright">© 2026 EmiaShop. All Rights Reserved.</div>
+    </footer>
+  </body>
+</html>
